@@ -9,4 +9,10 @@ How to make a function automatically retry a failing operation, waiting longer b
 - 
 
 ### Blockers hit
+### Progress
+Wrote a small test (testWait) to confirm wait() actually pauses execution before
+continuing — logs "starting", waits ~1s, logs "finished".
+
+### Result
+[tried running it still waiting on progress]
 -
