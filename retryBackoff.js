@@ -5,3 +5,12 @@ function wait(milliseconds) {
     setTimeout(resolve, milliseconds);
   });
 }
+async function testWait() {
+  console.log("The wait is starting");
+
+  await wait(1000);
+
+  console.log("The wait is finished");
+}
+
+testWait();
